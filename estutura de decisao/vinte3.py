@@ -1,22 +1,29 @@
-num1 = float(input('Digite o primeiro numero:'))
-num2 = float(input('Digite o segundo numero:'))
-inteiro = int (num1) (num2)
+num1 = float(input('Digite o primeiro numero: '))
+num2 = float(input('Digite o segundo numero: '))
 
-resto = num1 and num2 % 2
+numeros = [num1, num2]
 
-if num1 or num2 == 0:
-    print("Esse numero é PAR ")
-else:
-    print("Esse numero é IMPAR ")    
+print("\n--- RESULTADOS ---")
 
-if num1 or num2 == inteiro :
-    print("Esse número é INTERO")
-else:
-    print("Esse número é DECIMAL")   
-
-if num1 or num2 > 0:
-    print('esse valor é positivo')
-else:
-    print('esse valor é negativo')   
-
- 
+for num in numeros:
+    print(f"\nAnálise do número: {num}")
+    
+    parte_inteira = int(num)
+    
+    if num == parte_inteira:
+        print("Tipo: INTERO")
+     
+        if num % 2 == 0:
+            print("Paridade: PAR")
+        else:
+            print("Paridade: ÍMPAR")
+            
+    else:
+        print("Tipo: DECIMAL")
+       
+    if num > 0:
+        print("Sinal: Positivo")
+    elif num < 0:
+        print("Sinal: Negativo")
+    else:
+        print("Sinal: Zero")
