@@ -1,0 +1,9 @@
+nota1=int(input('digite a primeira nota:'))
+nota2=int(input('digite a segunda nota:'))
+nota3=int(input('digite a terceira nota:'))
+nota4=int(input('digite a quarta nota:'))
+
+soma= nota1 + nota2 + nota3 + nota4
+divisao = soma/ 4
+
+print('a média das notas será: ',divisao)
